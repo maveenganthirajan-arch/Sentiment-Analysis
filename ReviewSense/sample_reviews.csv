@@ -1,0 +1,37 @@
+review_id,customer,product,rating,review,label
+1,Aarav,Headphones,5,"Absolutely love these headphones! Sound quality is amazing and battery lasts all day.",positive
+2,Diya,Headphones,1,"Terrible product. Stopped working after two days and support was useless.",negative
+3,Rohan,Laptop,4,"Great performance for the price, very fast and the screen is gorgeous.",positive
+4,Meera,Laptop,2,"Battery drains quickly and the fan is very noisy. Disappointed.",negative
+5,Kabir,Phone,3,"It is an average phone. Does the job, nothing special.",neutral
+6,Ananya,Phone,5,"Excellent camera and smooth experience. Highly recommend this phone!",positive
+7,Vikram,Shoes,2,"Poor quality, the sole came off within a week. Waste of money.",negative
+8,Isha,Shoes,5,"So comfortable and stylish. Best shoes I have ever bought.",positive
+9,Arjun,Blender,3,"The blender works okay. Delivery arrived on time. Packaging was standard.",neutral
+10,Sneha,Blender,1,"Awful. Leaks everywhere and very hard to clean. Do not buy.",negative
+11,Dev,Watch,4,"Beautiful design and accurate fitness tracking. Really happy with it.",positive
+12,Pooja,Watch,3,"Watch is fine. Looks as shown in the picture, neither good nor bad.",neutral
+13,Nikhil,Backpack,5,"Sturdy, spacious and looks fantastic. Perfect for travel!",positive
+14,Riya,Backpack,2,"The zipper broke on the first trip. Very poor stitching.",negative
+15,Karan,Speaker,3,"Sound is okay for the price. Bluetooth connects fine, bass is average.",neutral
+16,Tara,Speaker,5,"Wow, what a speaker! Loud, clear and totally worth every rupee.",positive
+17,Manav,Camera,1,"Worst purchase ever. Blurry photos and the lens arrived scratched.",negative
+18,Sana,Camera,4,"Sharp photos and easy to use. Great value, I am very pleased.",positive
+19,Yash,Tablet,3,"Tablet is decent. Screen is normal and the speed is acceptable.",neutral
+20,Neha,Tablet,2,"Slow, laggy and keeps crashing. Not worth the money at all.",negative
+21,Rahul,Keyboard,5,"Smooth keys, great build and the backlight looks lovely. Love it!",positive
+22,Kavya,Keyboard,2,"Keys stick and the Bluetooth keeps disconnecting. Frustrating experience.",negative
+23,Om,Mouse,3,"It is a mouse. Works as described, ordinary quality.",neutral
+24,Zoya,Mouse,4,"Comfortable grip and very responsive. Good product overall.",positive
+25,Ishaan,Charger,1,"Got extremely hot and stopped charging. Dangerous and horrible quality.",negative
+26,Lata,Charger,4,"Charges fast and the cable is durable. Satisfied with the purchase.",positive
+27,Raj,Lamp,3,"Lamp arrived on Tuesday. Light is average, assembly took ten minutes.",neutral
+28,Mira,Lamp,5,"Bright, elegant and super easy to set up. Fantastic buy!",positive
+29,Sameer,Chair,2,"Uncomfortable seat and the armrest cracked. Very disappointing.",negative
+30,Anika,Chair,5,"Incredibly comfortable for long work hours. Excellent quality chair.",positive
+31,Jay,Bottle,3,"Bottle is okay. Keeps water cool for a few hours, nothing more.",neutral
+32,Esha,Bottle,1,"Not good at all. It leaks and smells bad. Hate it.",negative
+33,Tanvi,Router,4,"Strong signal and easy setup. Internet is much faster now. Happy!",positive
+34,Ravi,Router,2,"Constant disconnects and the app is confusing. Bad experience.",negative
+35,Pari,Monitor,3,"Monitor is fine for office work. Average colours, standard stand.",neutral
+36,Aditya,Monitor,5,"Crisp display, vibrant colours and great value. Love this monitor!",positive
